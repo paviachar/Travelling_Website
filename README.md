@@ -111,7 +111,7 @@ Install XAMPP and start:
 ### 2. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/travel_website.git
+https://github.com/paviachar/Travelling_Website.git
 ```
 
 Or download the repository as ZIP and extract it.
